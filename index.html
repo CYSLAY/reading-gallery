@@ -1021,6 +1021,12 @@
             <div class="bookshelf-layout">
                 <div class="bookshelf-scroll">
                 <div class="bookshelf">
+                    <button class="shelf-book" type="button" aria-label="打开《道诡异仙》读书笔记" data-book-id="daoguiyixian" data-title="道诡异仙" data-date="读完 2026-12-04" data-cover="images/daoguiyixian_cover_20261204.webp" style="--spine-art:url('images/spines/decorations/daoguiyixian.webp');--spine-color:#7A191A;--spine-text:#FDFDFD;--spine-line:rgba(253,253,253,0.35);--book-height:188px;--book-width:37px;--hover-width:132px;">
+                        <span class="spine-art" aria-hidden="true" style="top:calc(var(--book-height) - 36px);bottom:2px;height:auto;background-size:contain;opacity:0.70;filter:none;"></span>
+                        <span class="spine-cover" style="background-image:url('images/daoguiyixian_cover_20261204.webp');background-size:contain;"></span>
+                        <img src="images/spines/daoguiyixian_20261204.webp" alt="道诡异仙" class="spine-title-img" style="height:calc(var(--book-height) - 72px);">
+                    </button>
+
                     <button class="shelf-book" type="button" aria-label="打开《幸福的习惯》读书笔记" data-book-id="happyhabits" data-title="幸福的习惯" data-date="读完 2026-11-06" data-cover="images/happyhabits_cover_20261106.webp" style="--spine-art:url('images/spines/decorations/happyhabits.webp');--spine-color:#FEF9F6;--spine-text:#5F4483;--spine-line:rgba(95,68,131,0.35);--book-height:158px;--book-width:34px;--hover-width:113px;">
                         <span class="spine-art" aria-hidden="true" style="top:calc(var(--book-height) - 32px);bottom:2px;height:auto;background-size:contain;opacity:0.66;filter:none;"></span>
                         <span class="spine-cover" style="background-image:url('images/happyhabits_cover_20261106.webp');background-size:contain;"></span>
@@ -1284,6 +1290,19 @@
         </section>
 
         <div class="books-grid">
+
+            <!-- 道诡异仙 -->
+            <div class="book-card" onclick="openModal('daoguiyixian')">
+                <div class="book-cover-wrapper"><img class="book-cover" src="images/daoguiyixian_cover_20261204.webp" alt="道诡异仙封面" style="object-fit:contain;"></div>
+                <div class="book-info">
+                    <div class="finish-date">读完 2026-12-04</div>
+                    <div class="book-title">《道诡异仙》</div>
+                    <div class="book-meta">狐尾的笔 著</div>
+                    <div class="book-tags"><span class="tag">#东方玄幻</span><span class="tag">#中式克苏鲁</span><span class="tag">#网络小说</span></div>
+                    <div class="book-summary">爽感来自近乎精神刺激的疯狂与不断叠加的感官刺激，但篇幅和强行续更的拖沓，超出了愿意投入的长度和时间。</div>
+                    <div class="click-hint">查看完整笔记 ↓</div>
+                </div>
+            </div>
 
             <!-- 幸福的习惯 -->
             <div class="book-card" onclick="openModal('happyhabits')">
@@ -2197,6 +2216,26 @@
                 </div>
             </div>
 
+        </div>
+    </div>
+
+    <!-- Modal: 道诡异仙 -->
+    <div id="modal-daoguiyixian" class="modal-overlay" onclick="closeModalOnOverlay(event, 'daoguiyixian')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('daoguiyixian')" aria-label="关闭">×</button>
+            <div class="modal-header">
+                <img class="modal-cover" src="images/daoguiyixian_cover_20261204.webp" alt="道诡异仙封面" style="object-fit:contain;">
+                <div class="modal-header-info">
+                    <div class="modal-book-title">《道诡异仙》</div>
+                    <div class="modal-book-meta"><strong>作者：</strong>狐尾的笔<br><strong>读完时间：</strong>2026-12-04</div>
+                    <div class="modal-tags"><span class="modal-tag">#东方玄幻</span><span class="modal-tag">#中式克苏鲁</span><span class="modal-tag">#网络小说</span></div>
+                </div>
+            </div>
+            <div class="modal-section">
+                <p class="original-line-layout" style="margin:0;white-space:pre-wrap">从中式克苏鲁的风格，到不断欺骗读者的“坐忘道”剧情走向，再到现实与幻觉、过去与未来穿插的写作方式，很多时候，爽感来源于那种近乎精神刺激的疯狂。抛下一切的自残和自毁不断提高心理阈值，让感官刺激不断叠加，文字也在刺痛着思绪。
+
+没想到要看这么久，确实已经超出了我能看完的长度和时间投入，也因为最终落入了强行续更的困境。</p>
+            </div>
         </div>
     </div>
 
