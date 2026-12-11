@@ -1021,6 +1021,12 @@
             <div class="bookshelf-layout">
                 <div class="bookshelf-scroll">
                 <div class="bookshelf">
+                    <button class="shelf-book" type="button" aria-label="打开《以日为鉴》读书笔记" data-book-id="yirijian" data-title="以日为鉴" data-date="读完 2026-12-11" data-cover="images/yirijian_cover_20261211.webp" style="--spine-art:url('images/spines/decorations/yirijian.webp');--spine-color:#D53E33;--spine-text:#FAF8FB;--spine-line:rgba(250,248,251,0.35);--book-height:176px;--book-width:52px;--hover-width:126px;">
+                        <span class="spine-art" aria-hidden="true" style="top:calc(var(--book-height) - 36px);bottom:2px;height:auto;background-size:contain;opacity:0.70;filter:none;"></span>
+                        <span class="spine-cover" style="background-image:url('images/yirijian_cover_20261211.webp');background-size:contain;"></span>
+                        <img src="images/spines/yirijian_20261211.webp" alt="以日为鉴" class="spine-title-img" style="height:calc(var(--book-height) - 72px);">
+                    </button>
+
                     <button class="shelf-book" type="button" aria-label="打开《道诡异仙》读书笔记" data-book-id="daoguiyixian" data-title="道诡异仙" data-date="读完 2026-12-04" data-cover="images/daoguiyixian_cover_20261204.webp" style="--spine-art:url('images/spines/decorations/daoguiyixian.webp');--spine-color:#7A191A;--spine-text:#FDFDFD;--spine-line:rgba(253,253,253,0.35);--book-height:188px;--book-width:37px;--hover-width:132px;">
                         <span class="spine-art" aria-hidden="true" style="top:calc(var(--book-height) - 36px);bottom:2px;height:auto;background-size:contain;opacity:0.70;filter:none;"></span>
                         <span class="spine-cover" style="background-image:url('images/daoguiyixian_cover_20261204.webp');background-size:contain;"></span>
@@ -1290,6 +1296,19 @@
         </section>
 
         <div class="books-grid">
+
+            <!-- 以日为鉴 -->
+            <div class="book-card" onclick="openModal('yirijian')">
+                <div class="book-cover-wrapper"><img class="book-cover" src="images/yirijian_cover_20261211.webp" alt="以日为鉴封面" style="object-fit:contain;"></div>
+                <div class="book-info">
+                    <div class="finish-date">读完 2026-12-11</div>
+                    <div class="book-title">《以日为鉴》</div>
+                    <div class="book-meta">分析师Boden 著 / 开明出版社</div>
+                    <div class="book-tags"><span class="tag">#日本经济</span><span class="tag">#社会观察</span><span class="tag">#衰退时代</span></div>
+                    <div class="book-summary">从保就业的代价、被牺牲的一代、学历贬值到医疗崩坏，梳理日本衰退期的社会链条；结尾出海的部分，像是衰退时代里最大的机会点。</div>
+                    <div class="click-hint">查看完整笔记 ↓</div>
+                </div>
+            </div>
 
             <!-- 道诡异仙 -->
             <div class="book-card" onclick="openModal('daoguiyixian')">
@@ -2216,6 +2235,60 @@
                 </div>
             </div>
 
+        </div>
+    </div>
+
+    <!-- Modal: 以日为鉴 -->
+    <div id="modal-yirijian" class="modal-overlay" onclick="closeModalOnOverlay(event, 'yirijian')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('yirijian')" aria-label="关闭">×</button>
+            <div class="modal-header">
+                <img class="modal-cover" src="images/yirijian_cover_20261211.webp" alt="以日为鉴封面" style="object-fit:contain;">
+                <div class="modal-header-info">
+                    <div class="modal-book-title">《以日为鉴》</div>
+                    <div class="modal-book-meta"><strong>作者：</strong>分析师Boden<br><strong>出版：</strong>开明出版社 / 2025年8月<br><strong>ISBN：</strong>9787513196093<br><strong>读完时间：</strong>2026-12-11</div>
+                    <div class="modal-tags"><span class="modal-tag">#日本经济</span><span class="modal-tag">#社会观察</span><span class="modal-tag">#衰退时代</span></div>
+                </div>
+            </div>
+            <div class="modal-section">
+                <div class="modal-section-title">一、衰退与保就业的代价</div>
+                <p>日本经济十年衰退期，政府为了保就业，豁免中小企业债务；房地产下滑导致银行破产，资金也无法再投入科技创新，科技停滞，由此开启新的失落十年。</p>
+                <p>之所以这样选择，是因为大规模裁员会让企业支付大量赔偿金，而失业人员会导致房贷断供，整个社会在企业端和居民端都会出现问题。</p>
+                <p>但保就业的本质，是牺牲一代人的就业。</p>
+            </div>
+            <div class="modal-section">
+                <div class="modal-section-title">二、被牺牲的一代</div>
+                <p>大量毕业生只能做临时工，由此带来啃老，以及如今养老等更大的社会问题。大学生心理出现问题，无论怎么努力也无法实现梦想，宅文化由此兴起。</p>
+                <p>“他们出生于20世纪70年代的日本婴儿潮时期，学生时代见证了日本80年代的经济腾飞，但却在毕业后迎面撞上90年代无止境的经济衰退。最终，他们成为日本收入最低、结婚率也最低的群体。”</p>
+                <p>这群人，有 1800 万。</p>
+            </div>
+            <div class="modal-section">
+                <div class="modal-section-title">三、从乡村回流城市</div>
+                <p>为解决城市失业人口问题，日本发展乡村基建和旅游业，但大量依靠借贷，最终导致破产。后来推动平成大合并、缩减基层岗位，人口又重回城市。</p>
+            </div>
+            <div class="modal-section">
+                <div class="modal-section-title">四、教育内卷与学历贬值</div>
+                <p>婴儿潮导致社会竞争加剧，大学学位不够，带来教育内卷；读完大学正好遇上经济崩溃，又面临就业困难，自杀率飙升。</p>
+                <p>经济停止增长时期，学历型社会开始瓦解，学历贬值；大学自负盈亏导致学费涨价，大学生读不起，日本沦为低学历社会。硕士博士扩招导致人才过剩，高学历成为主要贫困群体；教育经费缩减，又导致教师失业。</p>
+                <p>教育、贫困、没有希望，导致校园失控，校园暴力泛滥。</p>
+            </div>
+            <div class="modal-section">
+                <div class="modal-section-title">五、低欲望的应对</div>
+                <p>“做好储蓄”“不乱消费”和“低欲望生活”，是日本现在年轻人应对经济下行的三件法宝。</p>
+            </div>
+            <div class="modal-section">
+                <div class="modal-section-title">六、医疗崩坏</div>
+                <p>医疗崩坏，指老龄化加重后，社会医疗资源不足、医生过劳、医患矛盾激化；社会医疗财政支出过大，导致财政危机；降本增效又导致医疗质量下降。</p>
+            </div>
+            <div class="modal-section">
+                <div class="modal-section-title">七、出海</div>
+                <p>日本通过出海，完成经济复苏。</p>
+            </div>
+            <div class="modal-section">
+                <div class="modal-section-title">八、读后感受</div>
+                <p>前面写经济环境、就业等的部分比较清晰，确实就像当下我们的环境一样：内卷、压抑、冲突，没有希望。</p>
+                <p>中间医疗部分莫名其妙有些重复；最后出海的部分，看到的可能是一个衰退时代里最大的机会点。</p>
+            </div>
         </div>
     </div>
 
