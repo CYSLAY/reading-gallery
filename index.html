@@ -1021,6 +1021,12 @@
             <div class="bookshelf-layout">
                 <div class="bookshelf-scroll">
                 <div class="bookshelf">
+                    <button class="shelf-book" type="button" aria-label="打开《不原谅也没关系》读书笔记" data-book-id="notforgive" data-title="不原谅也没关系" data-date="读完 2026-12-21" data-cover="images/notforgive_cover_20261221.webp" style="--spine-art:url('images/spines/decorations/notforgive.webp');--spine-color:#BBDBDA;--spine-text:#242D6E;--spine-line:rgba(36,45,110,0.35);--book-height:206px;--book-width:61px;--hover-width:126px;">
+                        <span class="spine-art" aria-hidden="true" style="top:calc(var(--book-height) - 36px);bottom:2px;height:auto;background-size:contain;opacity:0.75;filter:none;"></span>
+                        <span class="spine-cover" style="background-image:url('images/notforgive_cover_20261221.webp');background-size:contain;"></span>
+                        <img src="images/spines/notforgive_20261221.webp" alt="不原谅也没关系" class="spine-title-img" style="height:calc(var(--book-height) - 66px);">
+                    </button>
+
                     <button class="shelf-book" type="button" aria-label="打开《以日为鉴》读书笔记" data-book-id="yirijian" data-title="以日为鉴" data-date="读完 2026-12-11" data-cover="images/yirijian_cover_20261211.webp" style="--spine-art:url('images/spines/decorations/yirijian.webp');--spine-color:#D53E33;--spine-text:#FAF8FB;--spine-line:rgba(250,248,251,0.35);--book-height:176px;--book-width:58px;--hover-width:126px;">
                         <span class="spine-art" aria-hidden="true" style="top:calc(var(--book-height) - 36px);bottom:2px;height:auto;background-size:contain;opacity:0.70;filter:none;"></span>
                         <span class="spine-cover" style="background-image:url('images/yirijian_cover_20261211.webp');background-size:contain;"></span>
@@ -1296,6 +1302,14 @@
         </section>
 
         <div class="books-grid">
+            <!-- 不原谅也没关系 -->
+            <div class="book-card" onclick="openModal('notforgive')">
+                <div class="book-cover-wrapper"><img class="book-cover" src="images/notforgive_cover_20261221.webp" alt="不原谅也没关系封面" style="object-fit:contain;"></div>
+                <div class="book-info"><div class="finish-date">读完 2026-12-21</div><div class="book-title">《不原谅也没关系》</div>
+                    <div class="book-meta">皮特·沃克 著 / 严菲菲 译</div><div class="book-tags"><span class="tag">#心理学</span><span class="tag">#复杂性创伤</span><span class="tag">#亲密关系</span></div>
+                    <div class="book-summary">读到“僵”的时候，我认出了自己。比起记住四种反应，我更想记住的是：人在很痛的时候，可能只看得见一条狭小的出路。</div><div class="click-hint">查看完整笔记 ↓</div></div>
+            </div>
+
 
             <!-- 以日为鉴 -->
             <div class="book-card" onclick="openModal('yirijian')">
@@ -2235,6 +2249,41 @@
                 </div>
             </div>
 
+        </div>
+    </div>
+
+    <!-- Modal: 不原谅也没关系 -->
+    <div id="modal-notforgive" class="modal-overlay" onclick="closeModalOnOverlay(event, 'notforgive')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('notforgive')" aria-label="关闭">×</button>
+            <div class="modal-header"><img class="modal-cover" src="images/notforgive_cover_20261221.webp" alt="不原谅也没关系封面" style="object-fit:contain;">
+                <div class="modal-header-info"><div class="modal-book-title">《不原谅也没关系》</div>
+                    <div class="modal-book-meta"><strong>作者：</strong>皮特·沃克　<strong>译者：</strong>严菲菲<br><strong>出版：</strong>北京科学技术出版社 / 2023年1月<br><strong>ISBN：</strong>9787571425517<br><strong>读完时间：</strong>2026-12-21　<strong>评价：</strong>10/10</div><div class="modal-tags"><span class="modal-tag">#心理学</span><span class="modal-tag">#复杂性创伤</span><span class="modal-tag">#亲密关系</span></div></div></div>
+            <div class="modal-section">
+                <div class="modal-section-title">读到“僵”的时候，我认出了自己</div>
+                <p>皮特·沃克是个极度温柔的作者。他自己也经历过创伤，写到那些一遇事就发火、躲开，或者先开口道歉的人时，文字里一直有很深的共情。这本书比我以往读过的心理学书都更往里走了一层。读到一半，我已经好几次停下来，想起自己和身边的人。</p>
+                <p>他用四种反应来讲复杂性创伤（CPTSD）：战、逃、僵、讨好。战，是在觉得要受伤时，先用愤怒或控制护住自己；逃，不一定是转身离开，也可能是把工作排得密不透风，只要还在忙，就不必停下来感受。僵，是把自己关起来，在电视、网络或游戏里待着，暂时不必回应谁。讨好，是还没弄清自己愿不愿意，就先答应了别人；有时连道歉也是这样。</p>
+                <p>我最能认出来的是自己的“僵”。尤其在那种没有议题、也没什么事要一起做的社交场合，非得自己开口，说点关于自己的事，我就更想逃。书里还写到几种反应会交替出现：一个人可以先拼命工作，然后长时间什么也不想做；也可以不停替别人张罗，却说不清自己需要什么。比起把谁归到哪一类，我更在意那个瞬间：心里已经那么痛了，那可能是当时唯一看得见的一条狭小的出路。理解这一点，并不等于一个人受过伤，就可以去伤害别人。</p>
+            </div>
+            <div class="modal-section">
+                <div class="modal-section-title">一句批评，怎么变成了自己的声音</div>
+                <p>“情绪闪回”让我明白，重回过去，不一定是眼前重新出现一幅画面。也可能眼前只是一次冷场，心里却已经回到那个没人理、没人能来帮忙的时候。沃克把它看作内在小孩发出的求救信号。这个区别很重要：眼下的难受是真的，但我害怕的事，不一定正在发生。</p>
+                <p>一个孩子反复等不到安慰，很难承认自己对大人的态度无能为力。相比之下，“是不是我还不够好”反倒给人一点指望：如果再懂事一点，再少犯一个错呢？久而久之，即使那个人已经不在场，批评也会用自己的声音继续说下去。这就是书里的“内在批判者”。它一头抓着完美主义，一头抓着灾难想象：这点事都做不好，以后还能做好什么？羞耻也从“这件事我没做好”变成“我这个人就不行”。这时即便有人肯定自己，也很容易当成对方看走了眼。</p>
+                <p>同样挑剔的目光也会朝外。别人的一个缺点被放得很大，足以盖过这个人所有的好；看到一条坏新闻，就像又给“谁都不能信”添了一件证据。更难觉察的是，批判有时听起来特别理直气壮：“我只是实话实说。”甚至一直说、不给对方开口的机会，也可能是在设法控制局面。这两种声音轮着来，最后就成了：世界太糟，不值得我去爱；我太糟，不值得被爱。</p>
+                <p>我也想到亲密关系里的“全或无”。有一点不愉快，就好像两个人之间什么都不好了；一个人的失望又成了另一个人防御的理由。我写下过一句话：“如果你爱我，就不会让我感到孤独。”再读一遍，前半句是在给对方判分，后半句才是我真正想说的事：我现在觉得很孤独。</p>
+            </div>
+            <div class="modal-section">
+                <div class="modal-section-title">先允许自己哭，再谈“足够好”</div>
+                <p>小时候哭，被人制止过。读到这里，我想问：那时我学会的是止住哭声，还是连难过本身也不该有？我不想凭一个片段给谁下结论，但这个问题值得留下。一个人如果常常听到责骂，很难凭空知道，原来人的声音也可以用来安慰自己。所谓情绪智力，在我这里不再是随时能把情绪收拾好，而是难过、害怕、生气的时候，不因此看轻自己。</p>
+                <p>书里的“自我母育”和“自我父育”，我把它们记成两件事：安慰，和保护。被忽视的孩子想知道，不完美的时候还有没有人爱他。可以对他说：“你不需要完美，我一样爱你和保护你。”无力自保的孩子想知道，那个时候，有没有人肯站到他这一边。沃克写的“时光机救援行动”，就是想象今天的自己回到当时，替那个还没能力说不的孩子开口。</p>
+                <p>这些地方也让我想到咨询关系：有时要紧的不是多高明的解释，而是我说出不那么好听的感受，对方仍然愿意听。原先记下的“五正一负”，我也更愿意当个提醒，而不是给亲密关系记分。提出不满以前，先说清我珍惜对方什么；说自己受了什么影响，不替别人解释动机。也不必要求对方在我肆意发火时照单全收。接纳情绪，不等于所有表达方式都得被接纳。</p>
+            </div>
+            <div class="modal-section">
+                <div class="modal-section-title">不把原谅变成另一项考核</div>
+                <p>我很喜欢书里判断康复的那个尺度：觉得自己“已经足够好”的时候，是不是比从前多了一点？不是再也不闪回，不是每次都处理得漂亮。批判者又开口时，手边可以留一张写着自己做得不错的事的单子。不需要证明自己多优秀，只是别让一句自责抹掉那些同样真实的事。也可以试着承受一句：“不认同我也没关系。”</p>
+                <p>关系里的另一种尝试，是冒一点险，让信得过的人看到优点之外的自己。比如，听对方说压力很大时，不急着给建议，也不忙着比谁更辛苦，只说：“其实我最近压力也很大。”说完，还要愿意把话头交回去。亲密不是一个人毫无保留地说到底，是两个人都能倾诉，也都能听。</p>
+                <p>最后还是回到书名。不原谅也没关系，不是说原谅一定等于否认伤害。是伤害还没机会被说出来，愤怒和悲伤还没被听见的时候，不必再添一句“你怎么到现在都不能原谅”。那听起来，太像那个熟悉的批判者了。我给这本书最高分，很大程度上就因为作者的这份温柔：你不需要先原谅谁，才值得被好好对待。</p>
+            </div>
         </div>
     </div>
 
