@@ -1021,6 +1021,11 @@
             <div class="bookshelf-layout">
                 <div class="bookshelf-scroll">
                 <div class="bookshelf">
+                    <button class="shelf-book" type="button" aria-label="打开《塔罗葵花宝典》读书笔记" data-book-id="tarotreasury" data-title="塔罗葵花宝典" data-date="读完 2026-12-27" data-cover="images/tarotreasury_cover_20261227.webp" data-title-status="awaiting-original-font" style="--spine-art:url('images/spines/decorations/tarotreasury_20261227.webp');--spine-color:#293B61;--spine-text:#F6F2E8;--spine-line:rgba(194,161,97,0.5);--book-height:200px;--book-width:61px;--hover-width:126px;">
+                        <span class="spine-art" aria-hidden="true" style="top:calc(var(--book-height) - 38px);bottom:3px;height:auto;background-size:contain;"></span>
+                        <span class="spine-cover" style="background-image:url('images/tarotreasury_cover_20261227.webp');background-size:contain;"></span>
+                        <img src="images/tarotreasury_cover_20261227.webp" alt="塔罗葵花宝典" class="spine-title-img" style="top:30px;height:calc(var(--book-height) - 82px);width:76%;object-fit:contain;">
+                    </button>
                     <button class="shelf-book" type="button" aria-label="打开《不原谅也没关系》读书笔记" data-book-id="notforgive" data-title="不原谅也没关系" data-date="读完 2026-12-21" data-cover="images/notforgive_cover_20261221.webp" style="--spine-art:url('images/spines/decorations/notforgive.webp');--spine-color:#BBDBDA;--spine-text:#242D6E;--spine-line:rgba(36,45,110,0.35);--book-height:206px;--book-width:61px;--hover-width:126px;">
                         <span class="spine-art" aria-hidden="true" style="top:calc(var(--book-height) - 36px);bottom:2px;height:auto;background-size:contain;opacity:0.75;filter:none;"></span>
                         <span class="spine-cover" style="background-image:url('images/notforgive_cover_20261221.webp');background-size:contain;"></span>
@@ -1302,6 +1307,12 @@
         </section>
 
         <div class="books-grid">
+            <div class="book-card" onclick="openModal('tarotreasury')">
+                <div class="book-cover-wrapper"><img class="book-cover" src="images/tarotreasury_cover_20261227.webp" alt="塔罗葵花宝典封面"></div>
+                <div class="book-info"><div class="finish-date">读完 2026-12-27</div><div class="book-title">《塔罗葵花宝典》</div>
+                <div class="book-meta">向日葵 著</div><div class="book-tags"><span class="tag">#塔罗</span><span class="tag">#牌义速记</span><span class="tag">#AI创作</span></div>
+                <div class="book-summary">看一张牌，注意到的细节变了，心情也跟着变了。读完这本书，我用 AI 给自己做了一套塔罗牌，还做了一个塔罗占卜应用。</div><div class="click-hint">查看完整笔记 ↓</div></div>
+            </div>
             <!-- 不原谅也没关系 -->
             <div class="book-card" onclick="openModal('notforgive')">
                 <div class="book-cover-wrapper"><img class="book-cover" src="images/notforgive_cover_20261221.webp" alt="不原谅也没关系封面"></div>
@@ -2253,6 +2264,79 @@
     </div>
 
     <!-- Modal: 不原谅也没关系 -->
+    <div id="modal-tarotreasury" class="modal-overlay" onclick="closeModalOnOverlay(event, 'tarotreasury')">
+        <div class="modal-content"><button class="modal-close" onclick="closeModal('tarotreasury')" aria-label="关闭">×</button>
+        <div class="modal-header"><img class="modal-cover" src="images/tarotreasury_cover_20261227.webp" alt="塔罗葵花宝典封面" style="object-fit:contain;">
+        <div class="modal-header-info"><div class="modal-book-title">《塔罗葵花宝典》</div>
+        <div class="modal-book-meta"><strong>作者：</strong>向日葵<br><strong>读完时间：</strong>2026-12-27　<strong>评价：</strong>9/10</div><div class="modal-tags"><span class="modal-tag">#塔罗</span><span class="modal-tag">#牌义速记</span><span class="modal-tag">#AI创作</span></div></div></div>
+<div class="modal-section"><div class="modal-section-title">读的时候</div>
+<p>没想到，今年读的最后一本书，可能是一本塔罗书。</p>
+<p>读的时候，我总忍不住在一张牌上多看一会儿。第一眼看牌面是一种心情，等到注意到一个之前没看见的细节，再去看作者怎么解读，感觉就变了。一张牌里能读出这么多层意思，是我之前没想过的。</p>
+<p>读完以后，我用 AI 给自己做了一套塔罗牌，还做了一个塔罗占卜应用。希望塔罗也能成为一件我会一直喜欢的事。下面是我从书里记下的牌义和读牌方法。</p>
+</div>
+<div class="modal-section"><div class="modal-section-title">四组小牌：先认花色</div>
+<p><strong>权杖</strong>｜火。行动，创造。</p>
+<p><strong>圣杯</strong>｜水。关系，柔软。</p>
+<p><strong>宝剑</strong>｜风。攻击，伤害。</p>
+<p><strong>钱币</strong>｜土。交易，现实。</p>
+</div>
+<div class="modal-section"><div class="modal-section-title">数字牌：从开始到完成</div>
+<p><strong>1</strong>｜开始。</p>
+<p><strong>2</strong>｜开始有了相互作用，还没有结果。</p>
+<p><strong>3</strong>｜合作有了初步的结果。</p>
+<p><strong>4</strong>｜在 3 的基础上，局面稳定下来。</p>
+<p><strong>5</strong>｜原有的稳定被打破，进入混乱与冲突。</p>
+<p><strong>6</strong>｜分享，也需要妥协。</p>
+<p><strong>7</strong>｜内省、奋斗，试着突破障碍。</p>
+<p><strong>8</strong>｜重新评估，再行动。已经很努力，但还没成功。</p>
+<p><strong>9</strong>｜有了成果，也走向独处。成果不小，人却孤独。</p>
+<p><strong>10</strong>｜完成与转化，也可能有追求过度的倾向。</p>
+</div>
+<div class="modal-section"><div class="modal-section-title">宫廷牌：看性格，不看性别</div>
+<p><strong>国王</strong>｜成熟的男性力量，有行动力。</p>
+<p><strong>王后</strong>｜成熟的女性力量。</p>
+<p><strong>骑士</strong>｜还不够成熟的年轻人，容易冲动。</p>
+<p><strong>侍者</strong>｜像孩子，天真，好奇。</p>
+</div>
+<div class="modal-section"><div class="modal-section-title">大牌：我记住的 22 张牌</div>
+<p><strong>0 · 愚人</strong>｜出生、开始、旅行。想到的是老顽童。逆位：鲁莽过了头。</p>
+<p><strong>1 · 魔术师</strong>｜连接天地，也代表沟通。四种要素准备就绪，聪明得像黄蓉，也可代表医生。逆位：无力施展，也有疾病的意象。</p>
+<p><strong>2 · 女祭司</strong>｜像小龙女，也让人想到圣母玛利亚。单身，心里有智慧，却不动声色。逆位：忽略了内心的声音。</p>
+<p><strong>3 · 皇后</strong>｜母亲、爱与关怀；像女娲，意味着开始，也能创造快乐。逆位：否定爱，或过度感性；书中也提到流产的意象。</p>
+<p><strong>4 · 皇帝</strong>｜父亲、权力与统治，讲秩序和规范，话却不多，有点像霸总。逆位：缺乏领导力，或走向暴君的一面。</p>
+<p><strong>5 · 教宗</strong>｜像孔子，是心灵成长的导师。也代表内心愿意服从的规范，以及学校教育、仪式和婚姻。逆位：突破传统，也有离婚的含义。</p>
+<p><strong>6 · 恋人</strong>｜既是爱情与和谐的关系，也可能是一个重大的抉择。逆位：选错了，关系出了问题，或是分离。</p>
+<p><strong>7 · 战车</strong>｜像战神。竞争、胜利、意志力与自律，迎接挑战。逆位：失败；书中也以交通事故为例。</p>
+<p><strong>8 · 力量</strong>｜以柔克刚，有勇有谋，驯服的是内心的野兽。逆位：无力，或滥用力量。</p>
+<p><strong>9 · 隐士</strong>｜处处小心，独自内省，也可能是从一段感情里退出来。逆位：粗心，或过度孤独。</p>
+<p><strong>10 · 命运之轮</strong>｜命运无常。幸运来了就把握机会，新一轮循环也由此开始。逆位：不走运，不宜投机，但仍有转变的可能。</p>
+<p><strong>11 · 正义</strong>｜平衡、公平地对待，哪怕纠结也要权衡后再做决定；也指法律程序。逆位：不公，或迟迟不做决定，逃避责任。</p>
+<p><strong>12 · 吊人</strong>｜牺牲，换个角度看世界。想到普罗米修斯这样的殉道者，有超乎常人的智慧。逆位：失去这份智慧，不敢突破。</p>
+<p><strong>13 · 死神</strong>｜结束。该改变或放弃时，就放下，重新来过。逆位：不愿结束，也不愿改变。</p>
+<p><strong>14 · 节制</strong>｜调和、融入、适应与疗愈。逆位：走向极端，失去节制，甚至上瘾。</p>
+<p><strong>15 · 恶魔</strong>｜沉溺于欲望，被功名利禄和物质所困。既是利欲熏心，也是自我束缚中的无知与无助。逆位：摆脱束缚、获得自由，也可能是突破了底线。</p>
+<p><strong>16 · 高塔</strong>｜变故突如其来，却也可能打破牢笼，焉知非福。逆位：仍被困住，或是缓慢地坍塌。</p>
+<p><strong>17 · 星星</strong>｜真正的自由、宁静与希望，像一汪让自己平静下来的生命之泉。逆位：绝望、无助、自卑。</p>
+<p><strong>18 · 月亮</strong>｜不安，以及潜意识里本能的恐惧。逆位：不确定性降低，谎言和隐秘慢慢浮现。</p>
+<p><strong>19 · 太阳</strong>｜全然的光明，希望与快乐。逆位：得到的不是自己想要的，仍不满足。</p>
+<p><strong>20 · 审判</strong>｜听到召唤，人生翻开新的一页；也像站在十字路口，面临判决。逆位：拒绝判断，或迎来不好的结果。</p>
+<p><strong>21 · 世界</strong>｜成功，目标达成。逆位：还留有一点瑕疵，不够自由，也不够自洽。</p>
+</div>
+<div class="modal-section"><div class="modal-section-title">怎么问，怎么把牌放在一起看</div>
+<p>我最想记住的是怎么问问题：少问“能不能”“会不会”，换成“怎么才能”。问的是 How。</p>
+<p><strong>是非题</strong>｜正位看作可用的资源，逆位看作要面对的问题。</p>
+<p><strong>人际关系</strong>｜先看哪一组牌出现得多。比如宝剑多，就留意关系里的伤害。</p>
+<p><strong>直指核心</strong>｜把有关联的牌放在一起看。比如，不把“问题的核心”和“可以怎么应对”拆开解读。</p>
+</div>
+<div class="modal-section"><div class="modal-section-title">看整副牌时的几条速记</div>
+<p>大牌多，按书里的读法，意味着事情的影响较深远；大牌落在哪个位置，哪个位置的问题就值得重点看。</p>
+<p>小牌看各花色的比例，用来判断问题更偏向哪一类。</p>
+<p>逆位多，留意事情是不是推进得艰难，或有什么是自己不愿面对的。</p>
+<p>同一个数字反复出现，可能是同一类问题在不同位置上出现。</p>
+<p>元素也要搭配着看：火与风、水与土同现，书里倾向于往顺利处解读；水与火、风与土同现，则倾向于往不利处解读。</p>
+</div>
+        </div>
+    </div>
     <div id="modal-notforgive" class="modal-overlay" onclick="closeModalOnOverlay(event, 'notforgive')">
         <div class="modal-content">
             <button class="modal-close" onclick="closeModal('notforgive')" aria-label="关闭">×</button>
